@@ -14,7 +14,15 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@mambo-platform/shared-ui": ["libss/shared/shared-ui/src/index.ts"],
+      "@mambo-platform/shared-models": [
+        "libss/shared/shared-models/src/index.ts"
+      ],
+      "@mambo-platform/shared-api": ["libss/shared/shared-api/src/index.ts"],
+      "@mambo-platform/shared-auth": ["libss/shared/shared-auth/src/index.ts"],
+      "@mambo-platform/shared-utils": ["libss/shared/shared-utils/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }

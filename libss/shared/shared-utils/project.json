@@ -1,0 +1,26 @@
+{
+  "name": "shared-utils",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libss/shared/shared-utils/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libss/shared/shared-utils",
+        "main": "libss/shared/shared-utils/src/index.ts",
+        "tsConfig": "libss/shared/shared-utils/tsconfig.lib.json",
+        "assets": ["libss/shared/shared-utils/*.md"]
+      }
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "libss/shared/shared-utils/jest.config.ts"
+      }
+    }
+  }
+}

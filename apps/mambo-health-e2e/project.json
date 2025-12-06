@@ -1,0 +1,9 @@
+{
+  "name": "mambo-health-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/mambo-health-e2e/src",
+  "implicitDependencies": ["mambo-health"],
+  "// targets": "to see all targets run: nx show project mambo-health-e2e --web",
+  "targets": {}
+}

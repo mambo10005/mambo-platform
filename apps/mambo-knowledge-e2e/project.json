@@ -1,0 +1,9 @@
+{
+  "name": "mambo-knowledge-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/mambo-knowledge-e2e/src",
+  "implicitDependencies": ["mambo-knowledge"],
+  "// targets": "to see all targets run: nx show project mambo-knowledge-e2e --web",
+  "targets": {}
+}
