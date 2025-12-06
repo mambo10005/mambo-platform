@@ -1,4 +1,4 @@
-# **Week 1 Manual — Mambo Platform Setup (Angular 20)**
+# **Week 1 Manual — Mambo Platform Setup**
 
 ## **Goal**
 
@@ -192,6 +192,21 @@ SUPABASE_ANON_KEY=...
 SUPABASE_SERVICE_ROLE_KEY=...
 ```
 
+---
+
+## **10. GitHub Repository Setup**
+
+Initialize Git:
+```powershell
+git init
+git branch main -m
+git add .
+git commit -m "Week 1: Mambo Platform Setup - initial Nx monorepo"
+```
+Create GitHub repo “mambo-platform” and push
+```powershell
+gh repo create mambo10005/mambo-platform --public --source=. --push
+```
 ---
 
 ✅ **Workspace is now ready**:
